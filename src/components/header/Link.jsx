@@ -1,5 +1,10 @@
 import classes from './Link.module.scss';
-import AnchorLink from 'react-anchor-link-smooth-scroll-v2'
+const AnchorLink = ({ href, children, ...props }) => (
+    <a href={href} {...props} onClick={(e) => {
+        e.preventDefault();
+        document.querySelector(href)?.scrollIntoView({ behavior: 'smooth' });
+    }}>{children}</a>
+);
 import { motion as m } from 'framer-motion';
 
 const Link = ({ target, text, layout }) => {

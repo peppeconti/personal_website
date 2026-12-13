@@ -17,10 +17,10 @@ const ContactForm = () => {
     const sendEmail = () => {
 
         emailjs.sendForm(
-            process.env.REACT_APP_SERVICE_ID,
-            process.env.REACT_APP_TEMPLATE_ID,
+            import.meta.env.VITE_SERVICE_ID,
+            import.meta.env.VITE_TEMPLATE_ID,
             form.current,
-            process.env.REACT_APP_USER_ID)
+            import.meta.env.VITE_USER_ID)
             .then((result) => {
                 setModalMessage({result: 'ok', text:'Your message was successfully sent!'});
                 console.log(result.text);

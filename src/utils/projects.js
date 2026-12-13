@@ -116,7 +116,7 @@ export const data = [
     repository: "https://github.com/peppeconti/connect-4",
   },
   {
-    id: 1,
+    id: 7,
     title: {
       text: "The Cave",
       size: "2.1rem",
