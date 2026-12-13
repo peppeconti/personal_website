@@ -35,9 +35,9 @@ const Link = ({ target, text, layout }) => {
             opacity: 1,
             x: '0%',
             transition: {
-                type: 'normal',
+                type: 'tween',
                 ease: 'linear',
-                duration: .2
+                duration: .6
             }
         }
     }
@@ -48,9 +48,9 @@ const Link = ({ target, text, layout }) => {
             opacity: 1,
             x: '0%',
             transition: {
-                type: 'normal',
+                type: 'tween',
                 ease: 'linear',
-                duration: .2
+                duration: .6
             }
         }
     }
@@ -61,9 +61,9 @@ const Link = ({ target, text, layout }) => {
             opacity: 1,
             y: '0%',
             transition: {
-                type: 'normal',
+                type: 'tween',
                 ease: 'linear',
-                duration: .2
+                duration: .6
             }
         }
     }
@@ -74,9 +74,9 @@ const Link = ({ target, text, layout }) => {
             opacity: 1,
             y: '0%',
             transition: {
-                type: 'normal',
+                type: 'tween',
                 ease: 'linear',
-                duration: .2
+                duration: .6
             }
         }
     }
