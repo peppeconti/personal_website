@@ -1,7 +1,7 @@
 import { Fragment } from 'react';
 import ReactDOM from 'react-dom';
 import classes from './Modal.module.scss';
-import { motion as m } from 'framer-motion';
+import { motion as m } from 'motion/react';
 import success from '../../assets/circle-check-solid.svg';
 import error from '../../assets/triangle-exclamation-solid.svg';
 

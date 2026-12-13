@@ -5,7 +5,7 @@ const AnchorLink = ({ href, children, ...props }) => (
         document.querySelector(href)?.scrollIntoView({ behavior: 'smooth' });
     }}>{children}</a>
 );
-import { motion as m } from 'framer-motion';
+import { motion as m } from 'motion/react';
 
 const Link = ({ target, text, layout }) => {
 

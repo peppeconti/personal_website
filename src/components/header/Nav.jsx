@@ -1,6 +1,6 @@
 import classes from './Nav.module.scss';
 import Link from './Link';
-import { motion as m } from 'framer-motion';
+import { motion as m } from 'motion/react';
 
 const Nav = () => {
 
