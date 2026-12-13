@@ -30,6 +30,7 @@
     display: flex;
     width: 100%;
     position: relative;
+    isolation: isolate;
     border-radius: 4rem;
 
 
@@ -39,6 +40,13 @@
         width: 50%;
         border-radius: inherit;
         padding: 2rem;
+    }
+
+    // keep both halves above .extension even when motion drops the transform at x: 0
+    .description,
+    .name {
+        position: relative;
+        z-index: 1;
     }
 
     // description box
@@ -153,6 +161,7 @@
 
     .extension {
         position: absolute;
+        z-index: 0;
         background-color: lighten(#1d1d1d, 5%);
         border-right: none;
         height: 100%;

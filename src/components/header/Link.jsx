@@ -1,6 +1,11 @@
 import classes from './Link.module.scss';
-import AnchorLink from 'react-anchor-link-smooth-scroll-v2'
-import { motion as m } from 'framer-motion';
+const AnchorLink = ({ href, children, ...props }) => (
+    <a href={href} {...props} onClick={(e) => {
+        e.preventDefault();
+        document.querySelector(href)?.scrollIntoView({ behavior: 'smooth' });
+    }}>{children}</a>
+);
+import { motion as m } from 'motion/react';
 
 const Link = ({ target, text, layout }) => {
 
@@ -30,9 +35,9 @@ const Link = ({ target, text, layout }) => {
             opacity: 1,
             x: '0%',
             transition: {
-                type: 'normal',
+                type: 'tween',
                 ease: 'linear',
-                duration: .2
+                duration: .6
             }
         }
     }
@@ -43,9 +48,9 @@ const Link = ({ target, text, layout }) => {
             opacity: 1,
             x: '0%',
             transition: {
-                type: 'normal',
+                type: 'tween',
                 ease: 'linear',
-                duration: .2
+                duration: .6
             }
         }
     }
@@ -56,9 +61,9 @@ const Link = ({ target, text, layout }) => {
             opacity: 1,
             y: '0%',
             transition: {
-                type: 'normal',
+                type: 'tween',
                 ease: 'linear',
-                duration: .2
+                duration: .6
             }
         }
     }
@@ -69,9 +74,9 @@ const Link = ({ target, text, layout }) => {
             opacity: 1,
             y: '0%',
             transition: {
-                type: 'normal',
+                type: 'tween',
                 ease: 'linear',
-                duration: .2
+                duration: .6
             }
         }
     }
