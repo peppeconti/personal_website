@@ -41,6 +41,13 @@
         padding: 2rem;
     }
 
+    // keep both halves above .extension even when motion drops the transform at x: 0
+    .description,
+    .name {
+        position: relative;
+        z-index: 1;
+    }
+
     // description box
 
     .description {
