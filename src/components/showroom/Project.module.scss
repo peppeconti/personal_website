@@ -30,6 +30,7 @@
     display: flex;
     width: 100%;
     position: relative;
+    isolation: isolate;
     border-radius: 4rem;
 
 
@@ -160,6 +161,7 @@
 
     .extension {
         position: absolute;
+        z-index: 0;
         background-color: lighten(#1d1d1d, 5%);
         border-right: none;
         height: 100%;
